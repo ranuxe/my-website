@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ceylon Car Sale - Premium Vehicles in Sri Lanka</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Ceylon Car Sale</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#inventory" class="nav-link">Inventory</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Find Your Perfect Car</h1>
+            <p>Premium vehicles with unbeatable prices and exceptional service in Sri Lanka</p>
+            <div class="hero-buttons">
+                <a href="#inventory" class="btn btn-primary">Browse Cars</a>
+                <a href="#contact" class="btn btn-secondary">Get Quote</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="car-showcase">
+                <i class="fas fa-car"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Why Choose Ceylon Car Sale?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Quality Guaranteed</h3>
+                    <p>All vehicles undergo thorough inspection and come with comprehensive warranties</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-dollar-sign"></i>
+                    <h3>Best Prices</h3>
+                    <p>Competitive pricing with flexible financing options to suit your budget</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Expert Service</h3>
+                    <p>Professional maintenance and repair services by certified technicians</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Trusted Dealer</h3>
+                    <p>Over 10 years of experience serving customers across Sri Lanka</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inventory Section -->
+    <section id="inventory" class="inventory">
+        <div class="container">
+            <h2>Our Vehicle Inventory</h2>
+            <div class="filter-section">
+                <div class="filter-group">
+                    <label for="brand-filter">Brand:</label>
+                    <select id="brand-filter">
+                        <option value="">All Brands</option>
+                        <option value="Toyota">Toyota</option>
+                        <option value="Honda">Honda</option>
+                        <option value="Nissan">Nissan</option>
+                        <option value="Mitsubishi">Mitsubishi</option>
+                        <option value="Suzuki">Suzuki</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="price-filter">Price Range:</label>
+                    <select id="price-filter">
+                        <option value="">All Prices</option>
+                        <option value="0-2000000">Under Rs. 2M</option>
+                        <option value="2000000-4000000">Rs. 2M - 4M</option>
+                        <option value="4000000-6000000">Rs. 4M - 6M</option>
+                        <option value="6000000+">Above Rs. 6M</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="type-filter">Vehicle Type:</label>
+                    <select id="type-filter">
+                        <option value="">All Types</option>
+                        <option value="Sedan">Sedan</option>
+                        <option value="SUV">SUV</option>
+                        <option value="Hatchback">Hatchback</option>
+                        <option value="Van">Van</option>
+                    </select>
+                </div>
+            </div>
+            <div class="cars-grid" id="cars-grid">
+                <!-- Cars will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-car-side"></i>
+                    <h3>Vehicle Sales</h3>
+                    <p>Wide selection of new and used vehicles with competitive pricing</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-credit-card"></i>
+                    <h3>Financing</h3>
+                    <p>Flexible financing options with low interest rates and quick approval</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-wrench"></i>
+                    <h3>Maintenance</h3>
+                    <p>Professional maintenance and repair services for all vehicle makes</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-exchange-alt"></i>
+                    <h3>Trade-ins</h3>
+                    <p>Fair trade-in values for your current vehicle towards your next purchase</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Ceylon Car Sale</h2>
+                    <p>With over a decade of experience in the automotive industry, Ceylon Car Sale has established itself as one of Sri Lanka's most trusted vehicle dealerships. We specialize in providing high-quality vehicles with exceptional customer service.</p>
+                    <p>Our commitment to excellence and customer satisfaction has made us the preferred choice for thousands of customers across the island. We offer a comprehensive range of services from vehicle sales to maintenance and financing.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>1000+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Vehicles Sold</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <i class="fas fa-building"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>123 Main Street, Colombo 03<br>Sri Lanka</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+94 11 234 5678<br>+94 77 123 4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@ceyloncarsale.lk<br>sales@ceyloncarsale.lk</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Hours</h3>
+                            <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Sat: 9:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Your Phone">
+                    </div>
+                    <div class="form-group">
+                        <select id="interest" name="interest">
+                            <option value="">I'm interested in...</option>
+                            <option value="buying">Buying a Vehicle</option>
+                            <option value="selling">Selling my Vehicle</option>
+                            <option value="financing">Financing Options</option>
+                            <option value="service">Service & Maintenance</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Ceylon Car Sale</h3>
+                    <p>Your trusted partner for quality vehicles and exceptional service in Sri Lanka.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#inventory">Inventory</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Vehicle Sales</a></li>
+                        <li><a href="#">Financing</a></li>
+                        <li><a href="#">Maintenance</a></li>
+                        <li><a href="#">Trade-ins</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Main Street, Colombo 03</p>
+                    <p><i class="fas fa-phone"></i> +94 11 234 5678</p>
+                    <p><i class="fas fa-envelope"></i> info@ceyloncarsale.lk</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ceylon Car Sale. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Stylish Car Details Modal -->
+    <div id="car-modal" class="modal-overlay">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2 id="modal-title">Car Details</h2>
+                <button class="modal-close" onclick="closeCarModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-content">
+                <div class="modal-image-section">
+                    <img id="modal-car-image" src="" alt="Car Image" class="modal-car-photo">
+                    <div class="modal-image-overlay">
+                        <div class="modal-brand-badge" id="modal-brand-badge">Brand</div>
+                        <div class="modal-type-badge" id="modal-type-badge">Type</div>
+                    </div>
+                </div>
+                <div class="modal-details-section">
+                    <div class="modal-price-section">
+                        <h3 id="modal-price">LKR 0</h3>
+                        <p id="modal-year-model">2023 Car Model</p>
+                    </div>
+                    <div class="modal-specs-grid">
+                        <div class="spec-item">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span id="modal-mileage">0 km</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-gas-pump"></i>
+                            <span id="modal-fuel">Petrol</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-cog"></i>
+                            <span id="modal-transmission">Manual</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-car"></i>
+                            <span id="modal-type">Sedan</span>
+                        </div>
+                    </div>
+                    <div class="modal-features-section">
+                        <h4>Features</h4>
+                        <div id="modal-features" class="features-list">
+                            <!-- Features will be populated by JavaScript -->
+                        </div>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn btn-primary" onclick="contactAboutCarFromModal()">
+                            <i class="fas fa-phone"></i> Contact Seller
+                        </button>
+                        <button class="btn btn-secondary" onclick="scheduleTestDrive()">
+                            <i class="fas fa-calendar"></i> Schedule Test Drive
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
